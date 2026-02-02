@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<title>BantuBet Sinais</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f14;
+  color: #ffffff;
+  text-align: center;
+}
+.header {
+  background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+  padding: 40px 20px;
+}
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+.header p {
+  color: #9ee7b7;
+  margin-top: 8px;
+}
+.card {
+  background: #111;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 14px;
+}
+.mult {
+  font-size: 44px;
+  color: #ffd700;
+  margin: 20px 0;
+}
+button {
+  width: 90%;
+  max-width: 340px;
+  padding: 15px;
+  margin-top: 12px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.btn-gen {
+  background: #00c853;
+  color: #000;
+}
+.btn-aff {
+  background: #00e676;
+  color: #000;
+}
+.footer {
+  font-size: 12px;
+  color: #aaa;
+  margin: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <h1>✈️ BantuBet Sinais</h1>
+  <p>Previsões demonstrativas • Sistema ativo 24h</p>
+</div>
+
+<div class="card">
+  <p>Saída recomendada</p>
+  <div class="mult" id="valor">2.00x</div>
+
+  <button class="btn-gen" onclick="gerar()">ALTERAR PREVISÃO</button>
+
+  <a href="https://bantubet.co.ao/affiliates/?btag=2331866" target="_blank">
+    <button class="btn-aff">CRIAR CONTA NA BANTUBET</button>
+  </a>
+</div>
+
+<div class="footer">
+  Conteúdo demonstrativo • Não garantimos resultados
+</div>
+
+<script>
+function gerar() {
+  let v = (Math.random() * (5 - 1) + 1).toFixed(2);
+  document.getElementById("valor").innerText = v + "x";
+}
+</script>
+
+</body>
+</html>
